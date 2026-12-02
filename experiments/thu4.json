@@ -1,0 +1,14 @@
+{
+  "note": "Thử Mosaic để xem AP50 trên ảnh thật có tăng so với thu2 không.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "mosaic": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
